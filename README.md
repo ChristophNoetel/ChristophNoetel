@@ -11,7 +11,7 @@ pipelines and business process knowledge to interactive dashboards and agentic a
 - AI-powered quality gates and content validation pipelines (GitHub Actions, SIGNAL queries)
 - Interactive dashboards for process intelligence metrics and calculated attributes
 - Claude Code skills and MCP server integrations for developer productivity
-- Agentic automation (turning old phones into AI agents, multi-agent orchestration)
+- Agentic automation, multi-agent orchestration, Agent performance Pint Accelerators
 
 ## Domains
 
