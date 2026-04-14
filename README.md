@@ -1,16 +1,28 @@
-## Hi there 👋
+### Hi, I'm Christoph
 
-<!--
-**ChristophNoetel/ChristophNoetel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at SAP on the Process Intelligence (Signavio) team in Munich, where I build
+AI-powered tooling for process mining accelerators, quality automation, and developer
+enablement. My focus is on scaling enterprise content operations -- from big data mining
+pipelines and business process knowledge to interactive dashboards and agentic automation.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Process mining accelerators and value accelerators for SAP Signavio
+- AI-powered quality gates and content validation pipelines (GitHub Actions, SIGNAL queries)
+- Interactive dashboards for process intelligence metrics and calculated attributes
+- Claude Code skills and MCP server integrations for developer productivity
+- Agentic automation (turning old phones into AI agents, multi-agent orchestration)
+
+## Domains
+
+Process mining, business process intelligence, big data mining, content modularity,
+enterprise AI operations, quality automation
+
+## Tech I use daily
+
+TypeScript, Python, GitHub Actions, Claude Code, YAML/SIGNAL, Obsidian
+
+## Current focus
+
+Agent mining on standardized AI agent data, interactive mode dashboards with calculated
+attributes and value metrics, and AI-powered quality frameworks for enterprise content at scale.
