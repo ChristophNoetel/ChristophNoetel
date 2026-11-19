@@ -20,7 +20,7 @@ enterprise AI operations, quality automation
 
 ## Tech I use daily
 
-TypeScript, Python, GitHub Actions, Claude Code, YAML/SIGNAL, Obsidian
+Claude Code, SQL, Python, GitHub Actions, YAML/SIGNAL, Obsidian
 
 ## Current focus
 
